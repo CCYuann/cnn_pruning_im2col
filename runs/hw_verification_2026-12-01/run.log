@@ -1,0 +1,3 @@
+seed 0: val Q15 0.7474 (saved 0.7474) | saturated branch 0.7474 | m8 post 0.7496 pre 0.7504 | main>127 12703/2252800000 side>127 309 changed outputs 41 | 56.5s
+seed 1: val Q15 0.7432 (saved 0.7432) | saturated branch 0.7434 | m8 post 0.7442 pre 0.7444 | main>127 3820/2252800000 side>127 552 changed outputs 337 | 56.1s
+seed 2: val Q15 0.7474 (saved 0.7474) | saturated branch 0.7476 | m8 post 0.7482 pre 0.7478 | main>127 14058/2252800000 side>127 965 changed outputs 662 | 56.1s

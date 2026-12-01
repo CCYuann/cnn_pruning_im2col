@@ -1,0 +1,377 @@
+{
+ "0": {
+  "run": "cifar100_resnet34_seed0_gradual_r90_floor",
+  "saved_val_q15": 0.7474,
+  "val_q15": 0.7474,
+  "val_q15_saturated_branch": 0.7474,
+  "val_m8_post": 0.7496,
+  "val_m8_pre": 0.7504,
+  "max_right_shift_q15": 48,
+  "max_right_shift_m8": 41,
+  "blocks": {
+   "0": {
+    "main_out": 4528,
+    "side_out": 0,
+    "elems": 327680000,
+    "changed": 0,
+    "has_short": false
+   },
+   "1": {
+    "main_out": 4655,
+    "side_out": 0,
+    "elems": 327680000,
+    "changed": 0,
+    "has_short": false
+   },
+   "2": {
+    "main_out": 1433,
+    "side_out": 0,
+    "elems": 327680000,
+    "changed": 0,
+    "has_short": false
+   },
+   "3": {
+    "main_out": 334,
+    "side_out": 309,
+    "elems": 163840000,
+    "changed": 14,
+    "has_short": true
+   },
+   "4": {
+    "main_out": 1371,
+    "side_out": 0,
+    "elems": 163840000,
+    "changed": 0,
+    "has_short": false
+   },
+   "5": {
+    "main_out": 8,
+    "side_out": 0,
+    "elems": 163840000,
+    "changed": 0,
+    "has_short": false
+   },
+   "6": {
+    "main_out": 1,
+    "side_out": 0,
+    "elems": 163840000,
+    "changed": 0,
+    "has_short": false
+   },
+   "7": {
+    "main_out": 175,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 10,
+    "has_short": true
+   },
+   "8": {
+    "main_out": 0,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "9": {
+    "main_out": 2,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "10": {
+    "main_out": 9,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "11": {
+    "main_out": 0,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "12": {
+    "main_out": 33,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "13": {
+    "main_out": 113,
+    "side_out": 0,
+    "elems": 40960000,
+    "changed": 17,
+    "has_short": true
+   },
+   "14": {
+    "main_out": 39,
+    "side_out": 0,
+    "elems": 40960000,
+    "changed": 0,
+    "has_short": false
+   },
+   "15": {
+    "main_out": 2,
+    "side_out": 0,
+    "elems": 40960000,
+    "changed": 0,
+    "has_short": false
+   }
+  },
+  "seconds": 56.5
+ },
+ "1": {
+  "run": "cifar100_resnet34_seed1_gradual_r90_floor",
+  "saved_val_q15": 0.7432,
+  "val_q15": 0.7432,
+  "val_q15_saturated_branch": 0.7434,
+  "val_m8_post": 0.7442,
+  "val_m8_pre": 0.7444,
+  "max_right_shift_q15": 48,
+  "max_right_shift_m8": 41,
+  "blocks": {
+   "0": {
+    "main_out": 1186,
+    "side_out": 0,
+    "elems": 327680000,
+    "changed": 0,
+    "has_short": false
+   },
+   "1": {
+    "main_out": 614,
+    "side_out": 0,
+    "elems": 327680000,
+    "changed": 0,
+    "has_short": false
+   },
+   "2": {
+    "main_out": 13,
+    "side_out": 0,
+    "elems": 327680000,
+    "changed": 0,
+    "has_short": false
+   },
+   "3": {
+    "main_out": 1251,
+    "side_out": 552,
+    "elems": 163840000,
+    "changed": 324,
+    "has_short": true
+   },
+   "4": {
+    "main_out": 383,
+    "side_out": 0,
+    "elems": 163840000,
+    "changed": 0,
+    "has_short": false
+   },
+   "5": {
+    "main_out": 34,
+    "side_out": 0,
+    "elems": 163840000,
+    "changed": 0,
+    "has_short": false
+   },
+   "6": {
+    "main_out": 68,
+    "side_out": 0,
+    "elems": 163840000,
+    "changed": 0,
+    "has_short": false
+   },
+   "7": {
+    "main_out": 77,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 7,
+    "has_short": true
+   },
+   "8": {
+    "main_out": 1,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "9": {
+    "main_out": 0,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "10": {
+    "main_out": 3,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "11": {
+    "main_out": 30,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "12": {
+    "main_out": 51,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "13": {
+    "main_out": 27,
+    "side_out": 0,
+    "elems": 40960000,
+    "changed": 6,
+    "has_short": true
+   },
+   "14": {
+    "main_out": 80,
+    "side_out": 0,
+    "elems": 40960000,
+    "changed": 0,
+    "has_short": false
+   },
+   "15": {
+    "main_out": 2,
+    "side_out": 0,
+    "elems": 40960000,
+    "changed": 0,
+    "has_short": false
+   }
+  },
+  "seconds": 56.1
+ },
+ "2": {
+  "run": "cifar100_resnet34_seed2_gradual_r90_floor",
+  "saved_val_q15": 0.7474,
+  "val_q15": 0.7474,
+  "val_q15_saturated_branch": 0.7476,
+  "val_m8_post": 0.7482,
+  "val_m8_pre": 0.7478,
+  "max_right_shift_q15": 48,
+  "max_right_shift_m8": 41,
+  "blocks": {
+   "0": {
+    "main_out": 12283,
+    "side_out": 0,
+    "elems": 327680000,
+    "changed": 0,
+    "has_short": false
+   },
+   "1": {
+    "main_out": 7,
+    "side_out": 0,
+    "elems": 327680000,
+    "changed": 0,
+    "has_short": false
+   },
+   "2": {
+    "main_out": 115,
+    "side_out": 0,
+    "elems": 327680000,
+    "changed": 0,
+    "has_short": false
+   },
+   "3": {
+    "main_out": 1217,
+    "side_out": 965,
+    "elems": 163840000,
+    "changed": 642,
+    "has_short": true
+   },
+   "4": {
+    "main_out": 48,
+    "side_out": 0,
+    "elems": 163840000,
+    "changed": 0,
+    "has_short": false
+   },
+   "5": {
+    "main_out": 2,
+    "side_out": 0,
+    "elems": 163840000,
+    "changed": 0,
+    "has_short": false
+   },
+   "6": {
+    "main_out": 96,
+    "side_out": 0,
+    "elems": 163840000,
+    "changed": 0,
+    "has_short": false
+   },
+   "7": {
+    "main_out": 178,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 3,
+    "has_short": true
+   },
+   "8": {
+    "main_out": 15,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "9": {
+    "main_out": 2,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "10": {
+    "main_out": 1,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "11": {
+    "main_out": 3,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "12": {
+    "main_out": 0,
+    "side_out": 0,
+    "elems": 81920000,
+    "changed": 0,
+    "has_short": false
+   },
+   "13": {
+    "main_out": 63,
+    "side_out": 0,
+    "elems": 40960000,
+    "changed": 17,
+    "has_short": true
+   },
+   "14": {
+    "main_out": 28,
+    "side_out": 0,
+    "elems": 40960000,
+    "changed": 0,
+    "has_short": false
+   },
+   "15": {
+    "main_out": 0,
+    "side_out": 0,
+    "elems": 40960000,
+    "changed": 0,
+    "has_short": false
+   }
+  },
+  "seconds": 56.1
+ }
+}

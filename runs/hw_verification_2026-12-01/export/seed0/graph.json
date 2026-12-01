@@ -1,0 +1,7 @@
+{
+ "final_scale": "0.0739538877338225",
+ "logit_scale": "0.1962731579157311",
+ "input_scale": "0.015947661061925213",
+ "conv_multiplier_bits": 8,
+ "flow": "q15_plan_z.quantize resnet34 + m8 at build (bias correction under m8)"
+}

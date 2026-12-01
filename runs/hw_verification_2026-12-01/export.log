@@ -1,0 +1,3 @@
+0 {'val_correct': 3752, 'val_acc': 0.7504, 'convs': 36, 'csv_rows': 8512, 'final_scale': '0.0739538877338225', 'logit_scale': '0.1962731579157311', 'peak_acc': 536866885}
+1 {'val_correct': 3722, 'val_acc': 0.7444, 'convs': 36, 'csv_rows': 8512, 'final_scale': '0.08014938535788182', 'logit_scale': '0.21772166875403698', 'peak_acc': 536882435}
+2 {'val_correct': 3739, 'val_acc': 0.7478, 'convs': 36, 'csv_rows': 8512, 'final_scale': '0.07281440580605367', 'logit_scale': '0.21413740022914615', 'peak_acc': 536881569}
